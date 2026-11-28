@@ -21,3 +21,17 @@ title: Portfolio |  Engineering
     </td>
   </tr>
 </table>
+
+<table class="table-card">
+  <tr>
+    <td>
+      <strong>Half Adder:</strong><br>
+      Implemented a half adder logic circuit using only BJT transistor circuits. This was made to increase my understanding of transistor biasing conditions, and the impact of resistor values, loading, and the different commom configurations. The circuit was simulated using LTspice
+    <br><br>
+    <a href="halfadderwithtransistors.html">More details</a>
+    </td>
+    <td class="table-card-side">
+        <strong>LTspice</strong>
+    </td>
+  </tr>
+</table>
