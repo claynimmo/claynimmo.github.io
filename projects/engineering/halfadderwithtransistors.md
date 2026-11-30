@@ -11,7 +11,7 @@ title: Portfolio |  Analogue to Digital Voice Recorder
     Download the LTspice circuit, halfadder.asc
 </a>
 
-A half adder takes two inputs, and returns the sum and carry. This component is highly usefull, especially when combined into a full adder, for the arithmetic logic unit (ALU) in CPUs. The truth table for the half adder is in the table:
+A half adder takes two inputs, and returns the sum and carry. This component is highly usefull, especially when combined into a full adder, for the arithmetic logic unit (ALU) in CPUs. The truth table for the half adder is:
 
 | A | B | SUM | CARRY |
 |----|----|----|----|
@@ -80,7 +80,7 @@ The output of the circuit is given in figure 6, showing the output is high when 
 
 
 ## Conclusion
-Combining the two circuits, the output matches the desired logic conditions. The measured output is displayed in the following table. The low input is set to 200mV to demonstrate the circuit will not give false positives with random voltages. The output remains low until the input voltage is $$> V_{be}$$, which for this circuit is 700mV. The same applies for the high voltage. It will always output high if it is above 700mV. However, lower input voltages may bias the circuit in active region instead of saturation.
+Combining the two circuits, the output matches the desired logic conditions. The measured output is displayed in the following table. The low input is set to 200mV to demonstrate the circuit will not give false positives with random voltages. The output remains low until the input voltage is $$> V_{be}$$, which for this circuit is 700mV. The same applies for the high voltage, where it will output high if it is above 700mV. However, lower input voltages may bias the circuit in active region instead of saturation.
 
 | A (V) | B (V) | SUM (V) | CARRY (V) |
 |----|----|----|----|
