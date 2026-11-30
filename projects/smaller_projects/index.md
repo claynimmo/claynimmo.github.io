@@ -6,7 +6,7 @@ title: Portfolio | Smaller Projects
 [Home](../../index.md) /
 
 ### Smaller Projects
-These projects represent small code snippets and projects to demonstrate my ability to program using a given language.
+These projects represent small code snippets, projects, and files to demonstrate my ability to program using a given language. These are also to refer back to when creating new projects, instead of remaking from nothing.
 
 <div class="navbutton-container">
 {% assign pages_in_folder = site.pages | where_exp: "p", "p.dir == page.dir" %}
