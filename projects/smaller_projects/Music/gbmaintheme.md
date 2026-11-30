@@ -32,4 +32,32 @@ This page contains the downloadable audio files for the soundtrack to Rebirth of
   <source src="../../../assets/files/music/enchanted_alpines.mp3">
 </audio>
 
+## Sky Palace
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/sky_palace.mp3">
+</audio>
 
+## The Abyss
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/abyss_area.mp3">
+</audio>
+
+## Final Stand
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/final_stand.mp3">
+</audio>
+
+## Raid
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/raid.mp3">
+</audio>
+
+## Alternate Dimension
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/alternate_dimension.mp3">
+</audio>
+
+## Threat Land
+<audio preload="none" controls>
+  <source src="../../../assets/files/music/threat_land.mp3">
+</audio>
