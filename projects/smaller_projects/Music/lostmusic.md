@@ -50,7 +50,7 @@ This soundtrack was reused for the ending segment of Midnight Bowling
 </audio>
 
 ## Dark Corals - Sunken Deities
-This is the only soundtrack that did not make the transistion from Sunken Deities to Rebirth of the Forsaken.
+This is the only soundtrack that did not make the transition from Sunken Deities to Rebirth of the Forsaken.
 <audio preload="none" controls>
   <source src="../../../assets/files/music/lost_sunken_deities_dark_corals.mp3">
 </audio>
